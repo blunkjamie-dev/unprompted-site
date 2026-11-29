@@ -2,15 +2,13 @@
   "schema": 1,
   "picture": "sock-dragon",
   "objects": [
-    "one-note",
     "lumpy-cup",
-    "sock-dragon",
-    "jar-of-quiet"
+    "one-note"
   ],
   "labels": {
     "wall": "WALL OF IDEAS",
-    "synth": "ONE-NOTE STUDIO",
+    "synth": "ONE NOTE, NO RUSH",
     "shelf": "THE OFFLINE SHELF"
   },
-  "appliedDate": null
+  "appliedDate": "2026-11-16"
 }
