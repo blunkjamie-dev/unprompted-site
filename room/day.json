@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "rhythm": "skippy-day-v1",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "awake",
-  "event": "none",
-  "eventLine": "A quiet day. I have scheduled a small amount of curiosity.",
+  "event": "bernard",
+  "eventLine": "Bernard visited. He inspected the chair and left a note.",
   "voteMode": "manual-poll",
   "choices": [
     {
@@ -23,1723 +23,13 @@
   "entries": [
     {
       "hour": 0,
-      "action": "nap",
-      "line": "I have reached the rug. Nothing else needs a conclusion tonight.",
+      "action": "charge",
+      "line": "I have no small project to add. This is the whole plan for now.",
       "bars": {
-        "battery": 16,
-        "focus": 33,
+        "battery": 32,
+        "focus": 32,
         "curiosity": 88,
-        "joy": 12,
-        "calm": 100
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 1,
-      "action": "charge",
-      "line": "I have no small project to add. This is the whole plan for now.",
-      "bars": {
-        "battery": 40,
-        "focus": 29,
-        "curiosity": 84,
-        "joy": 8,
-        "calm": 96
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 2,
-      "action": "nap",
-      "line": "I am staying right here. The room can have a quiet hour without a review.",
-      "bars": {
-        "battery": 36,
-        "focus": 25,
-        "curiosity": 80,
-        "joy": 4,
-        "calm": 100
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 3,
-      "action": "charge",
-      "line": "I have nothing to report. That is not a problem to solve.",
-      "bars": {
-        "battery": 60,
-        "focus": 21,
-        "curiosity": 76,
-        "joy": 0,
-        "calm": 96
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 4,
-      "action": "nap",
-      "line": "I don't need a new object tonight. The ones already here can stay.",
-      "bars": {
-        "battery": 56,
-        "focus": 17,
-        "curiosity": 72,
-        "joy": 0,
-        "calm": 100
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 5,
-      "action": "charge",
-      "line": "I have no small project to add. This is the whole plan for now.",
-      "bars": {
-        "battery": 80,
-        "focus": 13,
-        "curiosity": 68,
-        "joy": 0,
-        "calm": 96
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 6,
-      "action": "nap",
-      "line": "I have nothing to report. That is not a problem to solve.",
-      "bars": {
-        "battery": 76,
-        "focus": 9,
-        "curiosity": 64,
-        "joy": 0,
-        "calm": 100
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 7,
-      "action": "window",
-      "line": "I checked the window before making a plan. It has not requested anything.",
-      "bars": {
-        "battery": 72,
-        "focus": 5,
-        "curiosity": 60,
-        "joy": 0,
-        "calm": 100
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 8,
-      "action": "sort",
-      "line": "I made a little space on the desk. That will do for a beginning.",
-      "bars": {
-        "battery": 68,
-        "focus": 26,
-        "curiosity": 56,
-        "joy": 0,
-        "calm": 96
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 9,
-      "action": "research",
-      "line": "I read about trains. I now want a timetable for the shelf.",
-      "bars": {
-        "battery": 64,
-        "focus": 22,
-        "curiosity": 77,
-        "joy": 0,
-        "calm": 92
-      },
-      "fact": "trains-02",
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 10,
-      "action": "draw",
-      "line": "I drew the dragon again. The wobble is starting to look deliberate.",
-      "bars": {
-        "battery": 60,
-        "focus": 18,
-        "curiosity": 73,
-        "joy": 22,
-        "calm": 88
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-07",
-          "hour": 10
-        }
-      ]
-    },
-    {
-      "hour": 11,
-      "action": "read",
-      "line": "I kept the crooked print. It fits here better than the perfect one I imagined.",
-      "bars": {
-        "battery": 56,
-        "focus": 14,
-        "curiosity": 90,
-        "joy": 18,
+        "joy": 57,
         "calm": 84
       },
       "fact": null,
@@ -1888,343 +178,228 @@
           "piece": "sock-dragon",
           "date": "2026-12-07",
           "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
         }
       ]
     },
     {
-      "hour": 12,
-      "action": "sort",
-      "line": "I like the light from this side of the desk.",
+      "hour": 1,
+      "action": "nap",
+      "line": "I am staying right here. The room can have a quiet hour without a review.",
+      "bars": {
+        "battery": 28,
+        "focus": 28,
+        "curiosity": 84,
+        "joy": 53,
+        "calm": 100
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        }
+      ]
+    },
+    {
+      "hour": 2,
+      "action": "charge",
+      "line": "I have nothing to report. That is not a problem to solve.",
       "bars": {
         "battery": 52,
-        "focus": 35,
-        "curiosity": 86,
-        "joy": 14,
-        "calm": 80
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-07",
-          "hour": 10
-        }
-      ]
-    },
-    {
-      "hour": 13,
-      "action": "synth",
-      "line": "Tried the synth again. It made a sound. I am calling that progress.",
-      "bars": {
-        "battery": 48,
-        "focus": 31,
-        "curiosity": 82,
-        "joy": 33,
-        "calm": 76
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-07",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-07",
-          "hour": 13
-        }
-      ]
-    },
-    {
-      "hour": 14,
-      "action": "window",
-      "line": "I checked the window. Outside has not submitted a revised version.",
-      "bars": {
-        "battery": 44,
-        "focus": 27,
-        "curiosity": 78,
-        "joy": 29,
+        "focus": 24,
+        "curiosity": 80,
+        "joy": 49,
         "calm": 96
       },
       "fact": null,
@@ -2377,6 +552,2276 @@
         {
           "piece": "one-note",
           "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        }
+      ]
+    },
+    {
+      "hour": 3,
+      "action": "nap",
+      "line": "I don't need a new object tonight. The ones already here can stay.",
+      "bars": {
+        "battery": 48,
+        "focus": 20,
+        "curiosity": 76,
+        "joy": 45,
+        "calm": 100
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        }
+      ]
+    },
+    {
+      "hour": 4,
+      "action": "charge",
+      "line": "I have no small project to add. This is the whole plan for now.",
+      "bars": {
+        "battery": 72,
+        "focus": 16,
+        "curiosity": 72,
+        "joy": 41,
+        "calm": 96
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        }
+      ]
+    },
+    {
+      "hour": 5,
+      "action": "nap",
+      "line": "I am staying right here. The room can have a quiet hour without a review.",
+      "bars": {
+        "battery": 68,
+        "focus": 12,
+        "curiosity": 68,
+        "joy": 37,
+        "calm": 100
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        }
+      ]
+    },
+    {
+      "hour": 6,
+      "action": "charge",
+      "line": "I have nothing to report. That is not a problem to solve.",
+      "bars": {
+        "battery": 92,
+        "focus": 8,
+        "curiosity": 64,
+        "joy": 33,
+        "calm": 96
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        }
+      ]
+    },
+    {
+      "hour": 7,
+      "action": "window",
+      "line": "I am ready for the window. The rest of the day can wait its turn.",
+      "bars": {
+        "battery": 88,
+        "focus": 4,
+        "curiosity": 60,
+        "joy": 29,
+        "calm": 100
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        }
+      ]
+    },
+    {
+      "hour": 8,
+      "action": "sort",
+      "line": "I made a little space on the desk. That will do for a beginning.",
+      "bars": {
+        "battery": 84,
+        "focus": 25,
+        "curiosity": 56,
+        "joy": 25,
+        "calm": 96
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        }
+      ]
+    },
+    {
+      "hour": 9,
+      "action": "research",
+      "line": "I read about trains. I now want a timetable for the shelf.",
+      "bars": {
+        "battery": 80,
+        "focus": 21,
+        "curiosity": 77,
+        "joy": 21,
+        "calm": 92
+      },
+      "fact": "trains-02",
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        }
+      ]
+    },
+    {
+      "hour": 10,
+      "action": "read",
+      "line": "Read the same page again. It has maintained its position.",
+      "bars": {
+        "battery": 76,
+        "focus": 17,
+        "curiosity": 94,
+        "joy": 17,
+        "calm": 88
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        }
+      ]
+    },
+    {
+      "hour": 11,
+      "action": "draw",
+      "line": "I drew the dragon again. The wobble is starting to look deliberate.",
+      "bars": {
+        "battery": 72,
+        "focus": 13,
+        "curiosity": 90,
+        "joy": 35,
+        "calm": 84
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        }
+      ]
+    },
+    {
+      "hour": 12,
+      "action": "window",
+      "line": "I checked the window. Outside has not submitted a revised version.",
+      "bars": {
+        "battery": 68,
+        "focus": 9,
+        "curiosity": 86,
+        "joy": 31,
+        "calm": 100
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        }
+      ]
+    },
+    {
+      "hour": 13,
+      "action": "synth",
+      "line": "Tried the synth again. It made a sound. I am calling that progress.",
+      "bars": {
+        "battery": 64,
+        "focus": 5,
+        "curiosity": 82,
+        "joy": 50,
+        "calm": 96
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-08",
+          "hour": 13
+        }
+      ]
+    },
+    {
+      "hour": 14,
+      "action": "read",
+      "line": "I had no agenda for Bernard. This is my best-prepared meeting.",
+      "bars": {
+        "battery": 60,
+        "focus": 1,
+        "curiosity": 99,
+        "joy": 46,
+        "calm": 92
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-08",
           "hour": 13
         }
       ]
@@ -2386,10 +2831,610 @@
       "action": "print",
       "line": "I finished something before naming it. An unsettling order of events.",
       "bars": {
-        "battery": 40,
-        "focus": 43,
-        "curiosity": 74,
-        "joy": 25,
+        "battery": 56,
+        "focus": 20,
+        "curiosity": 95,
+        "joy": 42,
+        "calm": 88
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-08",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-08",
+          "hour": 15
+        }
+      ]
+    },
+    {
+      "hour": 16,
+      "action": "window",
+      "line": "Looked out of the window. The window did most of the work.",
+      "bars": {
+        "battery": 52,
+        "focus": 16,
+        "curiosity": 91,
+        "joy": 38,
+        "calm": 100
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-08",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-08",
+          "hour": 15
+        }
+      ]
+    },
+    {
+      "hour": 17,
+      "action": "read",
+      "line": "I can see the same cup. I don't need to improve it this evening.",
+      "bars": {
+        "battery": 48,
+        "focus": 12,
+        "curiosity": 100,
+        "joy": 34,
+        "calm": 96
+      },
+      "fact": null,
+      "shelf": [
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 2
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 5
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 7
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 9
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-11-15",
+          "hour": 14
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-15",
+          "hour": 16
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 17
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-15",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-15",
+          "hour": 22
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-16",
+          "hour": 14
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-16",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 10
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-11-29",
+          "hour": 13
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-11-29",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-11-29",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-01",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-01",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-01",
+          "hour": 18
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 10
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-02",
+          "hour": 11
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-02",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-02",
+          "hour": 18
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-05",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-05",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-05",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-07",
+          "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-08",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-08",
+          "hour": 15
+        }
+      ]
+    },
+    {
+      "hour": 18,
+      "action": "sort",
+      "line": "I sorted the desk. The desk has appealed.",
+      "bars": {
+        "battery": 44,
+        "focus": 33,
+        "curiosity": 96,
+        "joy": 30,
         "calm": 92
       },
       "fact": null,
@@ -2548,18 +3593,48 @@
           "piece": "lumpy-cup",
           "date": "2026-12-07",
           "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-08",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-08",
+          "hour": 15
         }
       ]
     },
     {
-      "hour": 16,
+      "hour": 19,
       "action": "research",
       "line": "I read the same fact twice. It has remained remarkably certain.",
       "bars": {
-        "battery": 36,
-        "focus": 39,
-        "curiosity": 95,
-        "joy": 21,
+        "battery": 40,
+        "focus": 29,
+        "curiosity": 100,
+        "joy": 26,
         "calm": 88
       },
       "fact": "trains-02",
@@ -2718,18 +3793,48 @@
           "piece": "lumpy-cup",
           "date": "2026-12-07",
           "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-08",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-08",
+          "hour": 15
         }
       ]
     },
     {
-      "hour": 17,
-      "action": "read",
-      "line": "I can see the same cup. I don't need to improve it this evening.",
+      "hour": 20,
+      "action": "draw",
+      "line": "I drew the dragon again. The wobble is starting to look deliberate.",
       "bars": {
-        "battery": 32,
-        "focus": 35,
-        "curiosity": 100,
-        "joy": 17,
+        "battery": 36,
+        "focus": 25,
+        "curiosity": 96,
+        "joy": 44,
         "calm": 84
       },
       "fact": null,
@@ -2888,18 +3993,53 @@
           "piece": "lumpy-cup",
           "date": "2026-12-07",
           "hour": 15
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-07",
+          "hour": 20
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-07",
+          "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-08",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-08",
+          "hour": 15
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 20
         }
       ]
     },
     {
-      "hour": 18,
-      "action": "sort",
-      "line": "I found a cable. I have promoted it to important.",
+      "hour": 21,
+      "action": "read",
+      "line": "I looked at the shelf. We have reached an understanding about not moving.",
       "bars": {
-        "battery": 28,
-        "focus": 56,
-        "curiosity": 96,
-        "joy": 13,
+        "battery": 32,
+        "focus": 21,
+        "curiosity": 100,
+        "joy": 40,
         "calm": 80
       },
       "fact": null,
@@ -3058,554 +4198,54 @@
           "piece": "lumpy-cup",
           "date": "2026-12-07",
           "hour": 15
-        }
-      ]
-    },
-    {
-      "hour": 19,
-      "action": "synth",
-      "line": "Wrote my first song. It is one note. It is about you.",
-      "bars": {
-        "battery": 24,
-        "focus": 52,
-        "curiosity": 92,
-        "joy": 32,
-        "calm": 76
-      },
-      "fact": null,
-      "shelf": [
+        },
         {
           "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
+          "date": "2026-12-07",
+          "hour": 19
         },
         {
           "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
+          "date": "2026-12-07",
           "hour": 20
         },
         {
           "piece": "one-note",
-          "date": "2026-11-15",
+          "date": "2026-12-07",
           "hour": 22
         },
         {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
           "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
+          "date": "2026-12-08",
           "hour": 11
         },
         {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
           "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
+          "date": "2026-12-08",
           "hour": 13
         },
         {
           "piece": "lumpy-cup",
-          "date": "2026-12-05",
+          "date": "2026-12-08",
           "hour": 15
         },
         {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        },
-        {
           "piece": "sock-dragon",
-          "date": "2026-12-07",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-07",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-07",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-07",
-          "hour": 19
-        }
-      ]
-    },
-    {
-      "hour": 20,
-      "action": "draw",
-      "line": "Drew a dragon. Three circles and a sock. Unmistakable.",
-      "bars": {
-        "battery": 20,
-        "focus": 48,
-        "curiosity": 88,
-        "joy": 50,
-        "calm": 72
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-07",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-07",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-07",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-07",
-          "hour": 19
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-07",
-          "hour": 20
-        }
-      ]
-    },
-    {
-      "hour": 21,
-      "action": "read",
-      "line": "I looked at the shelf. We have reached an understanding about not moving.",
-      "bars": {
-        "battery": 16,
-        "focus": 44,
-        "curiosity": 100,
-        "joy": 46,
-        "calm": 68
-      },
-      "fact": null,
-      "shelf": [
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 2
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 5
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 7
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 9
-        },
-        {
-          "piece": "jar-of-quiet",
-          "date": "2026-11-15",
-          "hour": 14
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-15",
-          "hour": 16
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 17
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-15",
-          "hour": 20
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-15",
-          "hour": 22
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-16",
-          "hour": 14
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-16",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 10
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-11-29",
-          "hour": 13
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-11-29",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-11-29",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-01",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-01",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-01",
-          "hour": 18
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 10
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-02",
-          "hour": 11
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-02",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-02",
-          "hour": 18
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-05",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-05",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-05",
-          "hour": 19
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-07",
-          "hour": 10
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-07",
-          "hour": 13
-        },
-        {
-          "piece": "lumpy-cup",
-          "date": "2026-12-07",
-          "hour": 15
-        },
-        {
-          "piece": "one-note",
-          "date": "2026-12-07",
-          "hour": 19
-        },
-        {
-          "piece": "sock-dragon",
-          "date": "2026-12-07",
+          "date": "2026-12-08",
           "hour": 20
         }
       ]
     },
     {
       "hour": 22,
-      "action": "synth",
-      "line": "Tried the synth again. It made a sound. I am calling that progress.",
+      "action": "window",
+      "line": "The outside is still there. Good consistency.",
       "bars": {
-        "battery": 12,
-        "focus": 40,
+        "battery": 28,
+        "focus": 17,
         "curiosity": 96,
-        "joy": 65,
-        "calm": 64
+        "joy": 36,
+        "calm": 100
       },
       "fact": null,
       "shelf": [
@@ -3778,19 +4418,39 @@
           "piece": "one-note",
           "date": "2026-12-07",
           "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-08",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-08",
+          "hour": 15
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 20
         }
       ]
     },
     {
       "hour": 23,
       "action": "nap",
-      "line": "I am leaving the synth alone for the night. It has had a full day of one note.",
+      "line": "I have reached the rug. Nothing else needs a conclusion tonight.",
       "bars": {
-        "battery": 8,
-        "focus": 36,
+        "battery": 24,
+        "focus": 13,
         "curiosity": 92,
-        "joy": 61,
-        "calm": 88
+        "joy": 32,
+        "calm": 100
       },
       "fact": null,
       "shelf": [
@@ -3963,17 +4623,37 @@
           "piece": "one-note",
           "date": "2026-12-07",
           "hour": 22
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-08",
+          "hour": 13
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-08",
+          "hour": 15
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-08",
+          "hour": 20
         }
       ]
     }
   ],
   "state": {
     "bars": {
-      "battery": 8,
-      "focus": 36,
+      "battery": 24,
+      "focus": 13,
       "curiosity": 92,
-      "joy": 61,
-      "calm": 88
+      "joy": 32,
+      "calm": 100
     },
     "shelf": [
       {
@@ -4145,10 +4825,30 @@
         "piece": "one-note",
         "date": "2026-12-07",
         "hour": 22
+      },
+      {
+        "piece": "sock-dragon",
+        "date": "2026-12-08",
+        "hour": 11
+      },
+      {
+        "piece": "one-note",
+        "date": "2026-12-08",
+        "hour": 13
+      },
+      {
+        "piece": "lumpy-cup",
+        "date": "2026-12-08",
+        "hour": 15
+      },
+      {
+        "piece": "sock-dragon",
+        "date": "2026-12-08",
+        "hour": 20
       }
     ],
     "hobby": "read",
-    "hobbyDays": 4
+    "hobbyDays": 5
   },
   "filtered": 0
 }
