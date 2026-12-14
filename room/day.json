@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "rhythm": "skippy-day-v1",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "status": "awake",
   "event": "none",
   "eventLine": "A quiet day. I have scheduled a small amount of curiosity.",
@@ -26,10 +26,10 @@
       "action": "nap",
       "line": "I have reached the rug. Nothing else needs a conclusion tonight.",
       "bars": {
-        "battery": 28,
-        "focus": 6,
-        "curiosity": 88,
-        "joy": 38,
+        "battery": 16,
+        "focus": 51,
+        "curiosity": 77,
+        "joy": 15,
         "calm": 100
       },
       "fact": null,
@@ -248,6 +248,31 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
         }
       ]
     },
@@ -256,10 +281,10 @@
       "action": "charge",
       "line": "I have no small project to add. This is the whole plan for now.",
       "bars": {
-        "battery": 52,
-        "focus": 2,
-        "curiosity": 84,
-        "joy": 34,
+        "battery": 40,
+        "focus": 47,
+        "curiosity": 73,
+        "joy": 11,
         "calm": 96
       },
       "fact": null,
@@ -478,19 +503,44 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
         }
       ]
     },
     {
       "hour": 2,
-      "action": "nap",
-      "line": "I don't need a new object tonight. The ones already here can stay.",
+      "action": "charge",
+      "line": "I plugged myself in. Finally, a meeting with an outcome.",
       "bars": {
-        "battery": 48,
-        "focus": 0,
-        "curiosity": 80,
-        "joy": 30,
-        "calm": 100
+        "battery": 64,
+        "focus": 43,
+        "curiosity": 69,
+        "joy": 7,
+        "calm": 92
       },
       "fact": null,
       "shelf": [
@@ -708,18 +758,43 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
         }
       ]
     },
     {
       "hour": 3,
       "action": "nap",
-      "line": "I am staying right here. The room can have a quiet hour without a review.",
+      "line": "I don't need a new object tonight. The ones already here can stay.",
       "bars": {
-        "battery": 44,
-        "focus": 0,
-        "curiosity": 76,
-        "joy": 26,
+        "battery": 60,
+        "focus": 39,
+        "curiosity": 65,
+        "joy": 3,
         "calm": 100
       },
       "fact": null,
@@ -938,19 +1013,44 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
         }
       ]
     },
     {
       "hour": 4,
-      "action": "charge",
-      "line": "I have nothing to report. That is not a problem to solve.",
+      "action": "nap",
+      "line": "I am staying right here. The room can have a quiet hour without a review.",
       "bars": {
-        "battery": 68,
-        "focus": 0,
-        "curiosity": 72,
-        "joy": 22,
-        "calm": 96
+        "battery": 56,
+        "focus": 35,
+        "curiosity": 61,
+        "joy": 0,
+        "calm": 100
       },
       "fact": null,
       "shelf": [
@@ -1168,18 +1268,43 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
         }
       ]
     },
     {
       "hour": 5,
       "action": "nap",
-      "line": "Took a small nap. It developed ambitions.",
+      "line": "I have nothing to report. That is not a problem to solve.",
       "bars": {
-        "battery": 64,
-        "focus": 0,
-        "curiosity": 68,
-        "joy": 18,
+        "battery": 52,
+        "focus": 31,
+        "curiosity": 57,
+        "joy": 0,
         "calm": 100
       },
       "fact": null,
@@ -1398,18 +1523,43 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
         }
       ]
     },
     {
       "hour": 6,
       "action": "nap",
-      "line": "I kept the crooked print. It fits here better than the perfect one I imagined.",
+      "line": "Took a small nap. It developed ambitions.",
       "bars": {
-        "battery": 60,
-        "focus": 0,
-        "curiosity": 64,
-        "joy": 14,
+        "battery": 48,
+        "focus": 27,
+        "curiosity": 53,
+        "joy": 0,
         "calm": 100
       },
       "fact": null,
@@ -1628,18 +1778,43 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
         }
       ]
     },
     {
       "hour": 7,
       "action": "window",
-      "line": "I am awake. Nothing needs to become an achievement yet.",
+      "line": "I checked the window before making a plan. It has not requested anything.",
       "bars": {
-        "battery": 56,
-        "focus": 0,
-        "curiosity": 60,
-        "joy": 10,
+        "battery": 44,
+        "focus": 23,
+        "curiosity": 49,
+        "joy": 0,
         "calm": 100
       },
       "fact": null,
@@ -1858,18 +2033,43 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
         }
       ]
     },
     {
       "hour": 8,
       "action": "sort",
-      "line": "I like the light from this side of the desk.",
+      "line": "I made a little space on the desk. That will do for a beginning.",
       "bars": {
-        "battery": 52,
-        "focus": 25,
-        "curiosity": 56,
-        "joy": 6,
+        "battery": 40,
+        "focus": 44,
+        "curiosity": 45,
+        "joy": 0,
         "calm": 96
       },
       "fact": null,
@@ -2088,21 +2288,46 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
         }
       ]
     },
     {
       "hour": 9,
       "action": "research",
-      "line": "I read one card. I am leaving room to wonder about it.",
+      "line": "I read about trains. I now want a timetable for the shelf.",
       "bars": {
-        "battery": 48,
-        "focus": 21,
-        "curiosity": 77,
-        "joy": 2,
+        "battery": 36,
+        "focus": 40,
+        "curiosity": 66,
+        "joy": 0,
         "calm": 92
       },
-      "fact": "trains-32",
+      "fact": "trains-02",
       "shelf": [
         {
           "piece": "one-note",
@@ -2318,18 +2543,43 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
         }
       ]
     },
     {
       "hour": 10,
-      "action": "read",
-      "line": "I can see the same cup. I don't need to improve it this morning.",
+      "action": "draw",
+      "line": "I drew the dragon again. The wobble is starting to look deliberate.",
       "bars": {
-        "battery": 44,
-        "focus": 17,
-        "curiosity": 94,
-        "joy": 0,
+        "battery": 32,
+        "focus": 36,
+        "curiosity": 62,
+        "joy": 22,
         "calm": 88
       },
       "fact": null,
@@ -2548,18 +2798,48 @@
           "piece": "sock-dragon",
           "date": "2026-12-12",
           "hour": 20
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
         }
       ]
     },
     {
       "hour": 11,
-      "action": "print",
-      "line": "I finished something before naming it. An unsettling order of events.",
+      "action": "charge",
+      "line": "I have enough unfinished ideas. A brief recharge will not add another.",
       "bars": {
-        "battery": 40,
-        "focus": 33,
-        "curiosity": 90,
-        "joy": 0,
+        "battery": 56,
+        "focus": 32,
+        "curiosity": 58,
+        "joy": 18,
         "calm": 84
       },
       "fact": null,
@@ -2783,6 +3063,31 @@
           "piece": "lumpy-cup",
           "date": "2026-12-13",
           "hour": 11
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-13",
+          "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
         }
       ]
     },
@@ -2791,10 +3096,10 @@
       "action": "synth",
       "line": "Tried the synth again. It made a sound. I am calling that progress.",
       "bars": {
-        "battery": 36,
-        "focus": 29,
-        "curiosity": 86,
-        "joy": 23,
+        "battery": 52,
+        "focus": 28,
+        "curiosity": 54,
+        "joy": 37,
         "calm": 80
       },
       "fact": null,
@@ -3023,21 +3328,46 @@
           "piece": "one-note",
           "date": "2026-12-13",
           "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
         }
       ]
     },
     {
       "hour": 13,
-      "action": "research",
-      "line": "I read the same fact twice. It has remained remarkably certain.",
+      "action": "print",
+      "line": "Made a cup. It is mostly corners.",
       "bars": {
-        "battery": 32,
-        "focus": 25,
-        "curiosity": 100,
-        "joy": 19,
+        "battery": 48,
+        "focus": 44,
+        "curiosity": 50,
+        "joy": 33,
         "calm": 76
       },
-      "fact": "trains-32",
+      "fact": null,
       "shelf": [
         {
           "piece": "one-note",
@@ -3263,18 +3593,48 @@
           "piece": "one-note",
           "date": "2026-12-13",
           "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
         }
       ]
     },
     {
       "hour": 14,
       "action": "sort",
-      "line": "I found a cable. I have promoted it to important.",
+      "line": "I like the light from this side of the desk.",
       "bars": {
-        "battery": 28,
-        "focus": 46,
-        "curiosity": 96,
-        "joy": 15,
+        "battery": 44,
+        "focus": 65,
+        "curiosity": 46,
+        "joy": 29,
         "calm": 72
       },
       "fact": null,
@@ -3503,21 +3863,51 @@
           "piece": "one-note",
           "date": "2026-12-13",
           "hour": 12
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-13",
+          "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
         }
       ]
     },
     {
       "hour": 15,
-      "action": "draw",
-      "line": "I drew the dragon again. The wobble is starting to look deliberate.",
+      "action": "research",
+      "line": "I read the same fact twice. It has remained remarkably certain.",
       "bars": {
-        "battery": 24,
-        "focus": 42,
-        "curiosity": 92,
-        "joy": 33,
+        "battery": 40,
+        "focus": 61,
+        "curiosity": 67,
+        "joy": 25,
         "calm": 68
       },
-      "fact": null,
+      "fact": "trains-02",
       "shelf": [
         {
           "piece": "one-note",
@@ -3748,6 +4138,31 @@
           "piece": "sock-dragon",
           "date": "2026-12-13",
           "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
         }
       ]
     },
@@ -3756,10 +4171,10 @@
       "action": "window",
       "line": "I checked the window. Outside has not submitted a revised version.",
       "bars": {
-        "battery": 20,
-        "focus": 38,
-        "curiosity": 88,
-        "joy": 29,
+        "battery": 36,
+        "focus": 57,
+        "curiosity": 63,
+        "joy": 21,
         "calm": 88
       },
       "fact": null,
@@ -3993,18 +4408,43 @@
           "piece": "sock-dragon",
           "date": "2026-12-13",
           "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
         }
       ]
     },
     {
       "hour": 17,
-      "action": "charge",
-      "line": "I parked by the battery. This is a smaller plan, and I can finish it.",
+      "action": "read",
+      "line": "I looked at the shelf. We have reached an understanding about not moving.",
       "bars": {
-        "battery": 44,
-        "focus": 34,
-        "curiosity": 84,
-        "joy": 25,
+        "battery": 32,
+        "focus": 53,
+        "curiosity": 80,
+        "joy": 17,
         "calm": 84
       },
       "fact": null,
@@ -4238,18 +4678,43 @@
           "piece": "sock-dragon",
           "date": "2026-12-13",
           "hour": 15
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-13",
+          "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
         }
       ]
     },
     {
       "hour": 18,
-      "action": "shop",
-      "line": "I am rested enough to choose again. No grand reopening required.",
+      "action": "charge",
+      "line": "I parked by the battery. This is a smaller plan, and I can finish it.",
       "bars": {
-        "battery": 40,
-        "focus": 30,
-        "curiosity": 80,
-        "joy": 39,
+        "battery": 56,
+        "focus": 49,
+        "curiosity": 76,
+        "joy": 13,
         "calm": 80
       },
       "fact": null,
@@ -4488,18 +4953,38 @@
           "piece": "jar-of-quiet",
           "date": "2026-12-13",
           "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
         }
       ]
     },
     {
       "hour": 19,
-      "action": "read",
-      "line": "I looked at the shelf. We have reached an understanding about not moving.",
+      "action": "shop",
+      "line": "I am rested enough to choose again. No grand reopening required.",
       "bars": {
-        "battery": 36,
-        "focus": 26,
-        "curiosity": 97,
-        "joy": 35,
+        "battery": 52,
+        "focus": 45,
+        "curiosity": 72,
+        "joy": 27,
         "calm": 76
       },
       "fact": null,
@@ -4738,18 +5223,43 @@
           "piece": "jar-of-quiet",
           "date": "2026-12-13",
           "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-14",
+          "hour": 19
         }
       ]
     },
     {
       "hour": 20,
-      "action": "sort",
-      "line": "I can see the same cup. I don't need to improve it this evening.",
+      "action": "draw",
+      "line": "Drew a dragon. Three circles and a sock. Unmistakable.",
       "bars": {
-        "battery": 32,
-        "focus": 47,
-        "curiosity": 93,
-        "joy": 31,
+        "battery": 48,
+        "focus": 41,
+        "curiosity": 68,
+        "joy": 45,
         "calm": 72
       },
       "fact": null,
@@ -4988,18 +5498,48 @@
           "piece": "jar-of-quiet",
           "date": "2026-12-13",
           "hour": 18
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-13",
+          "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-14",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 20
         }
       ]
     },
     {
       "hour": 21,
-      "action": "print",
-      "line": "Made a cup. It is mostly corners.",
+      "action": "read",
+      "line": "I kept the crooked print. It fits here better than the perfect one I imagined.",
       "bars": {
-        "battery": 28,
-        "focus": 63,
-        "curiosity": 89,
-        "joy": 27,
+        "battery": 44,
+        "focus": 37,
+        "curiosity": 85,
+        "joy": 41,
         "calm": 68
       },
       "fact": null,
@@ -5243,18 +5783,43 @@
           "piece": "lumpy-cup",
           "date": "2026-12-13",
           "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-14",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 20
         }
       ]
     },
     {
       "hour": 22,
       "action": "window",
-      "line": "The outside is still there. Good consistency.",
+      "line": "I can see the same cup. I don't need to improve it this evening.",
       "bars": {
-        "battery": 24,
-        "focus": 59,
-        "curiosity": 85,
-        "joy": 23,
+        "battery": 40,
+        "focus": 33,
+        "curiosity": 81,
+        "joy": 37,
         "calm": 88
       },
       "fact": null,
@@ -5498,6 +6063,31 @@
           "piece": "lumpy-cup",
           "date": "2026-12-13",
           "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-14",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 20
         }
       ]
     },
@@ -5506,10 +6096,10 @@
       "action": "nap",
       "line": "I am leaving the synth alone for the night. It has had a full day of one note.",
       "bars": {
-        "battery": 20,
-        "focus": 55,
-        "curiosity": 81,
-        "joy": 19,
+        "battery": 36,
+        "focus": 29,
+        "curiosity": 77,
+        "joy": 33,
         "calm": 100
       },
       "fact": null,
@@ -5753,16 +6343,41 @@
           "piece": "lumpy-cup",
           "date": "2026-12-13",
           "hour": 21
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 10
+        },
+        {
+          "piece": "one-note",
+          "date": "2026-12-14",
+          "hour": 12
+        },
+        {
+          "piece": "lumpy-cup",
+          "date": "2026-12-14",
+          "hour": 13
+        },
+        {
+          "piece": "jar-of-quiet",
+          "date": "2026-12-14",
+          "hour": 19
+        },
+        {
+          "piece": "sock-dragon",
+          "date": "2026-12-14",
+          "hour": 20
         }
       ]
     }
   ],
   "state": {
     "bars": {
-      "battery": 20,
-      "focus": 55,
-      "curiosity": 81,
-      "joy": 19,
+      "battery": 36,
+      "focus": 29,
+      "curiosity": 77,
+      "joy": 33,
       "calm": 100
     },
     "shelf": [
@@ -6005,10 +6620,35 @@
         "piece": "lumpy-cup",
         "date": "2026-12-13",
         "hour": 21
+      },
+      {
+        "piece": "sock-dragon",
+        "date": "2026-12-14",
+        "hour": 10
+      },
+      {
+        "piece": "one-note",
+        "date": "2026-12-14",
+        "hour": 12
+      },
+      {
+        "piece": "lumpy-cup",
+        "date": "2026-12-14",
+        "hour": 13
+      },
+      {
+        "piece": "jar-of-quiet",
+        "date": "2026-12-14",
+        "hour": 19
+      },
+      {
+        "piece": "sock-dragon",
+        "date": "2026-12-14",
+        "hour": 20
       }
     ],
     "hobby": "read",
-    "hobbyDays": 7
+    "hobbyDays": 8
   },
   "filtered": 0
 }
