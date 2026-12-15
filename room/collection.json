@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "source": {
-    "date": "2026-12-13",
-    "day_sha256": "827f6ff0779eef152b407f5d3fd6c6a10c4228f84deb1d7c5ea3c1e59bfaa970"
+    "date": "2026-12-14",
+    "day_sha256": "9bdbd5bd212243f14eb1410beeb3d1d0499aa9ffc68a0cb2c221cf6954bc24f3"
   },
   "items": [
     {
@@ -244,6 +244,31 @@
       "piece": "lumpy-cup",
       "date": "2026-12-13",
       "hour": 21
+    },
+    {
+      "piece": "sock-dragon",
+      "date": "2026-12-14",
+      "hour": 10
+    },
+    {
+      "piece": "one-note",
+      "date": "2026-12-14",
+      "hour": 12
+    },
+    {
+      "piece": "lumpy-cup",
+      "date": "2026-12-14",
+      "hour": 13
+    },
+    {
+      "piece": "jar-of-quiet",
+      "date": "2026-12-14",
+      "hour": 19
+    },
+    {
+      "piece": "sock-dragon",
+      "date": "2026-12-14",
+      "hour": 20
     }
   ]
 }
