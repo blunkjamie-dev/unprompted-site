@@ -59,7 +59,23 @@ button.snow[aria-pressed="true"]{background:#dfe7f4;color:#0f1318;border-color:#
 <div id="stage"></div>
 <div class="bar"><button data-mode="drone" aria-pressed="true" hidden>Drone view</button><button data-mode="short" aria-pressed="false">&#9654; Watch the Short</button><button class="snow" id="snowBtn" aria-pressed="false">&#10052; Snowballs</button><button id="shopBtn" aria-expanded="false">&#127873; Gift shop</button><button id="soundBtn" aria-pressed="true" aria-label="Sound">&#128266;</button><span class="hint" id="found">0 / 24 doors opened</span><span class="hint">Open a door, tap a bot or a stall. Drag to fly.</span></div>
 <div id="count" class="count" hidden></div>
-<div id="shop" class="shop" hidden role="dialog" aria-label="Market gift shop"><button class="x" id="shopX" aria-label="Close">&#10005;</button><h2>Market gift shop</h2><div id="shopList"></div><div class="more"><a href="/stickers">Your sticker album &rarr;</a><a href="/derby">Play Wind-Up Derby &rarr;</a></div></div>
+<div id="shop" class="shop" hidden role="dialog" aria-label="Market gift shop"><button class="x" id="shopX" aria-label="Close">&#10005;</button><h2>Market gift shop</h2><a id="market-unwrapped" class="item" hidden href="https://skippy-unwrapped.netlify.app" target="_blank" rel="noopener"><span style="color:#f2cf4a;font-weight:800">🎁 Skippy Unwrapped: the crew's 2026, and you pick the awards</span></a>
+<script>
+(() => {
+  const link = document.getElementById('market-unwrapped');
+  const end = Date.parse('2027-01-01T00:00:00-06:00');
+  let timer;
+  function sync() {
+    clearTimeout(timer);
+    const left = end - Date.now();
+    link.hidden = !(left > 0);
+    if (left > 0) timer = setTimeout(sync, Math.min(left, 86400000));
+  }
+  sync();
+  window.addEventListener('pageshow', sync);
+  document.addEventListener('visibilitychange', sync);
+})();
+</script><div id="shopList"></div><div class="more"><a href="/stickers">Your sticker album &rarr;</a><a href="/derby">Play Wind-Up Derby &rarr;</a></div></div>
 <div class="doors" aria-label="Advent doors"><button data-door="1" aria-label="Door 1">1</button><button data-door="2" aria-label="Door 2">2</button><button data-door="3" aria-label="Door 3">3</button><button data-door="4" aria-label="Door 4">4</button><button data-door="5" aria-label="Door 5">5</button><button data-door="6" aria-label="Door 6">6</button><button data-door="7" aria-label="Door 7">7</button><button data-door="8" aria-label="Door 8">8</button><button data-door="9" aria-label="Door 9">9</button><button data-door="10" aria-label="Door 10">10</button><button data-door="11" aria-label="Door 11">11</button><button data-door="12" aria-label="Door 12">12</button><button data-door="13" aria-label="Door 13">13</button><button data-door="14" aria-label="Door 14">14</button><button data-door="15" aria-label="Door 15">15</button><button data-door="16" aria-label="Door 16">16</button><button data-door="17" aria-label="Door 17">17</button><button data-door="18" aria-label="Door 18">18</button><button data-door="19" aria-label="Door 19">19</button><button data-door="20" aria-label="Door 20">20</button><button data-door="21" aria-label="Door 21">21</button><button data-door="22" aria-label="Door 22">22</button><button data-door="23" aria-label="Door 23">23</button><button data-door="24" aria-label="Door 24">24</button></div>
 <div id="intro" class="intro"><div class="intro-card"><h1>Crew Christmas Market</h1><p>Seven robots. Twenty-four doors. Every phrase taken literally.</p><div class="soon" id="soon" hidden></div><br><button id="enter">Enter the market</button></div></div>
 <div id="setup" class="setup" hidden></div><div id="doortag" class="doortag" hidden></div><div id="toast" class="toast" role="status" hidden></div>
